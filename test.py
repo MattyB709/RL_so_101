@@ -4,7 +4,7 @@ import mujoco.viewer
 import mujoco
 import mujoco.viewer
 
-model = mujoco.MjModel.from_xml_path("assets/so_101.xml")
+model = mujoco.MjModel.from_xml_path("assets/world.xml")
 data  = mujoco.MjData(model)
 
 # fire up the viewer (non-blocking; closes when window is closed)
